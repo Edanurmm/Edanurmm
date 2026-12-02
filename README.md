@@ -1,130 +1,101 @@
-# Hi, I'm Edanur 👋
+<h1 align="center">Hey, I'm Edanur 👋</h1>
 
-**Computer Engineer | MSc Artificial Intelligence & Data Science**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=7C3AED&center=true&vCenter=true&width=620&lines=Computer+Engineer+%C2%B7+AI%2FML+Researcher;Teaching+machines+to+understand+human+motion;LLMs+%E2%80%A2+Computer+Vision+%E2%80%A2+Robotics+%E2%80%A2+XR;Turning+ideas+into+working+systems" alt="Typing SVG" />
+</p>
 
-I build AI-powered systems — combining ML pipelines, LLM integration, and software engineering to create real, deployable solutions.
-
----
-
-## 🚀 About Me
-
-- 🎓 BSc Computer Engineering — Sivas Cumhuriyet University
-- 📚 MSc AI & Data Science — Sivas Cumhuriyet University *(Expected 2027)*
-- 💼 Former Business Support Consultant @ Detaysoft *(SAP Digital Transformation)*
-- 🤖 Teknofest — Autonomous Robot Project *(LED lighting control & 3D drawing)*
-- 🥊 Boxing & Kickboxing enthusiast — which is why my thesis is about VR sports coaching
+<p align="center">
+  <a href="https://www.linkedin.com/in/edanur-dilara-mandaci/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://orcid.org/0009-0007-8764-8983"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Edanurmm&style=for-the-badge&color=7C3AED&label=VIEWS" alt="Profile Views" />
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+```python
+class Edanur:
+    role       = "Computer Engineer · AI/ML Researcher"
+    lab        = "CÜNAM — Nanophotonics Application & Research Center"
+    studying   = "MSc in AI & Data Science @ Sivas Cumhuriyet University"
+    building   = "VR MotionLab AI — my thesis on VR-based human motion analysis"
+    learning   = ["ROS 2", "autonomous robotics", "Edge AI"]
+    off_screen = ["boxing", "kickboxing"]  # yes, that's where the thesis idea came from 🥊
 
-**Languages & Frameworks**
+    def motto(self):
+        return "Always curious. Always building."
+```
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+## 🔭 What I'm Exploring
 
-**AI & Data Science**
+- 🔬 **Applied ML for semiconductor technologies** — research at CÜNAM
+- 🥽 **VR-based human motion analysis** & multimodal sensor fusion
+- 🧠 **LLMs, Generative AI & RAG** — local and cloud, from prompt to pipeline
+- 👁️ **Computer vision & Edge AI** — intelligent systems that run where the data lives
+- 🤖 **ROS 2 & autonomous robotics** — currently leveling up
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logoColor=white)
+## 🛠️ Toolbox
 
-**Tools & Infrastructure**
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cs,dotnet,js,react,html,css&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=sklearn,opencv,fastapi,flask,postgres,docker,git,linux&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=unity,ros&theme=dark" />
+</p>
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/LLMs-412991?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenXR-5C2D91?style=flat-square" />
+  <img src="https://img.shields.io/badge/IoT-00979D?style=flat-square" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/Entity_Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+</p>
 
----
+## 🏆 Highlights
 
-## 📂 Featured Projects
+> 🥈 **2nd Place in Türkiye — TEKNOFEST 2026**
+> Industrial Robotics Applications Competition, with **Team Yiğido** — we built an autonomous industrial forklift robot.
 
-### 🥊 [VR Motion Coaching](https://github.com/Edanurmm/vr-motion-coaching)
-> LLM-Enhanced Intelligent Coaching System for VR-Based Human Motion Analysis
+- ☁️ Huawei Cloud Developer Associate — **AI** (HCCDA-AI)
+- ☁️ Huawei Cloud Developer Associate — **Tech Essentials**
 
-My thesis PoC. Analyzes boxing and squat movements using sensor data, classifies motion quality with **Random Forest**, and generates personalized coaching feedback via **GPT-4o-mini**.
+## 📚 Research & Publications
 
-- 🔬 Prompt engineering comparison (v1 vs v2 vs v3)
-- 📊 Inter-rater reliability analysis
-- 🌐 EN/TR language comparison
-- 🏗️ Next: SlimeVR sensors + Unity + local LLM via Ollama
+<details>
+<summary><b>📖 Book Chapters</b> — Livre de Lyon</summary>
+<br/>
 
-`Python` `Flask` `scikit-learn` `OpenAI API` `React` `REST API`
+- **The Industrial Internet of Things (IIoT) and Predictive Maintenance: The Zero-Defect Vision in Production Management** — *2026 · First Author*
+- **Multimodal AI Systems for Complex Engineering Problems** — *Second Author*
+- **IoT-Enhanced MIS Architectures for Autonomous Robotic Systems: Real-Time Decision Making and Human–Computer Interaction Frameworks** — *2025 · First Author*
 
----
+</details>
 
-### 💰 [Check Website](https://github.com/Edanurmm/checkwebsite)
-> Price Comparison Platform — aggregates product prices across multiple sellers
+<details>
+<summary><b>📄 Journal Articles</b></summary>
+<br/>
 
-Built a normalized 7-table SQL Server schema, RESTful API with filtering, sorting and JOIN queries. Frontend in Vanilla JS.
+- **Global Trends and Scientific Networks in Mesenchymal Stem Cell Research in Hematology: A 20-Year Bibliometric Insight** — *Journal of Medicine and Palliative Care, 2025 · Co-Author*
+- **The Impact of Pre-Transplant Fibrinogen and D-Dimer Levels on Transplantation Outcomes in Autologous Stem Cell Transplantation** — *Journal of Health Sciences and Medicine, 2025 · Co-Author*
 
-- 📐 Normalized database design (3NF)
-- 🔗 Entity Framework DB First
-- 🔍 LINQ-based filtering, JOIN, GroupBy
-- 📖 Swagger documentation
+</details>
 
-`C#` `ASP.NET Core` `Entity Framework` `MSSQL` `REST API` `JavaScript`
+<details>
+<summary><b>🎤 Conference</b></summary>
+<br/>
 
----
+- **Comparison of IoT Use Cases and Communication Technologies** — *4th Sivas International Conference on Scientific and Innovation Research, 2025*
 
-### 🤖 [Ollama Project](https://github.com/Edanurmm/ollama-project)
-> Local LLM Infrastructure — client-server architecture over local network
+</details>
 
-Set up a two-machine client-server setup: Ollama runs on a 16GB RAM server machine, development happens on a lightweight client. No cloud dependency.
+## 📊 GitHub Activity
 
-- 🔒 Privacy-first — no data leaves the local network
-- ⚙️ `.env` based configuration management
-- 🔄 OpenAI-compatible API — drop-in replacement
-
-`Python` `Ollama` `REST API` `dotenv`
-
----
-
-## 📚 Publications & Book Chapter
-
-### 📖 Book Chapter — Livre de Lyon, 2025
-**"IoT-Enhanced MIS Architectures for Autonomous Robotic Systems: Real-Time Decision Making and Human–Computer Interaction Frameworks"**
-
-*Information Technologies in Managerial Decision-Making: Foundations and Application* — **Chapter VIII**
-
-Co-authored with Doç. Dr. Ahmet Gürkan Yüksek & Adil Nas.
-
-Topics covered:
-- IoT-enhanced Management Information Systems (MIS) architectures
-- Real-time decision making in autonomous robotic systems
-- Human–Computer Interaction (HCI) frameworks
-
-🔗 [Access the chapter](https://lnkd.in/dtEiQeUc)
-
----
-
-### 📄 Journal Publications
-
-- *"The impact of pre-transplant fibrinogen and D-dimer levels on transplantation outcomes in autologous stem cell transplantation"* — **2nd Author**
-- *"Global trends and scientific networks in mesenchymal stem cell research in hematology: a 20-year bibliometric insight"* — **2nd Author**
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Edanurmm&theme=tokyonight&hide_border=true&ring=7C3AED&fire=7C3AED&currStreakLabel=7C3AED" alt="GitHub Streak" />
+</p>
 
 ---
 
-## 📜 Certifications
-
-- 🟡 **CKA** — Certified Kubernetes Administrator *(In Progress)*
-- 🔴 **HCCDA-AI** — Huawei Cloud Developer Associate (AI)
-- 🔴 **HCCDA** — Huawei Cloud Developer Associate (Tech Essential)
-- ☁️ Cloud Fundamentals & AWS Solutions Architecture
-
----
-
-## 📬 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edanur-dilara-mandac%C4%B1-a7522523a/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/Edanurmm)
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-8764-8983)
-
----
-
-*"I don't just use AI tools — I build systems with them."*
+<p align="center"><i>I don't just use AI tools — I build systems with them.</i> ⚡</p>
